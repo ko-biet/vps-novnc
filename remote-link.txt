@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://publish-shots-everything-arthur.trycloudflare.com/vnc.html
+URL       : https://art-breakfast-junior-computer.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-11-29 06:41:48
+Created   : 2026-11-29 18:38:33
 =======================================================
