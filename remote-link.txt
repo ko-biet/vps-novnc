@@ -1,9 +1,9 @@
 =======================================================
 noVNC INFO - DucThang x TrueHieu Edition
 =======================================================
-URL       : https://ground-formatting-ment-hit.trycloudflare.com/vnc.html
+URL       : https://partnership-agenda-crimes-console.trycloudflare.com/vnc.html
 Password  : hieudz
 Host      : trycloudflare
 Protocol  : noVNC over Cloudflared
-Created   : 2026-12-02 07:50:48
+Created   : 2026-12-03 12:26:08
 =======================================================
